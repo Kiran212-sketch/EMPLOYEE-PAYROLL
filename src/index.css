@@ -1,0 +1,19 @@
+/* DevSquad v1.0 - Main CSS Imports */
+
+/* Import all DevSquad styling files */
+@import './App.css';
+@import './styles/forms.css';
+@import './styles/landing.css';
+@import './styles/remaining-forms.css';
+
+/* Additional global styles */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
